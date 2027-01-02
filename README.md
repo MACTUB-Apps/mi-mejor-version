@@ -1,22 +1,21 @@
-# Mi mejor versión · My Best Version
+# MACTUB · Mi mejor versión | My Best Version
 
-**[Abrir el tablón en español](https://mactub-apps.github.io/mi-mejor-version/?lang=es)　 · 　[Open the vision board in English](https://mactub-apps.github.io/mi-mejor-version/?lang=en)**
-
-> **⭐ Una estrella por nuestro trabajo · Support MACTUB**
->
-> Compartimos gratis la aplicación y su código. Si te sirve para aprender, la clonas o la incorporas a tu proyecto, **déjanos una estrella** pulsando **Star** arriba. Es voluntario y ayuda a que más personas descubran MACTUB.
->
-> We share the app and its code for free. If you learn from it, clone it or use it in your own project, **give us a star** using **Star** above. It’s optional and helps more people discover MACTUB.
->
-> **MACTUB · Construimos claridad.**
+**Una foto. Un objetivo. Una acción para hoy.**
 
 El 31, ponle imagen a tu 2027. El 1, da el primer paso.
 
-Convierte tus fotos en un tablón de objetivos, míralo en la tele y elige una acción para hoy. Gratis, sin registro y sin publicidad.
+Crea un tablón de objetivos con tus fotos, míralo en la tele y elige tu primer paso. Gratis, sin registro ni anuncios. Descarga un solo archivo HTML y úsalo sin conexión.
 
-Turn your photos into a vision board, watch it on TV and choose one step for today. One HTML file. No account, ads or installation.
+Build a free vision board with your photos, play it on your TV and choose one action for today. A single HTML file, no sign-up or ads. Works offline.
+
+**[Abrir el tablón en español](https://mactub-apps.github.io/mi-mejor-version/?lang=es)　 · 　[Open the vision board in English](https://mactub-apps.github.io/mi-mejor-version/?lang=en)**
 
 [![Demostración ilustrada de MACTUB. Choose a photo, build your vision board, pick a sound, watch on TV and take a first step.](demo.gif)](https://mactub-apps.github.io/mi-mejor-version/)
+
+**¿A quién le regalarías MACTUB?** [Comparte la aplicación](https://mactub-apps.github.io/mi-mejor-version/) con esa persona. El botón **Compartir MACTUB** envía solo una invitación y el enlace público. Tus fotos y tu tablón se quedan contigo.
+
+⭐ Si te sirve, la clonas o reutilizas el código, puedes dejar una **Star** para que otros descubran MACTUB. Es voluntario.  
+If you enjoy, clone or reuse MACTUB, a **Star** helps others find it. Sharing and starring are optional.
 
 ## Empieza con una foto
 
@@ -27,9 +26,7 @@ Turn your photos into a vision board, watch it on TV and choose one step for tod
 
 **Sin conexión** · [Descarga el proyecto](https://github.com/MACTUB-Apps/mi-mejor-version/archive/refs/heads/main.zip), descomprime el ZIP y abre únicamente `index.html`. Es el único archivo necesario. La exportación de vídeo depende del navegador.
 
-⭐ Si el código te resulta útil, puedes apoyar a MACTUB con **Star**. La descarga es libre.
-
-**Privacidad** · La app guarda los datos en el navegador cuando es posible. GitHub aloja la versión web. Antes de cambiar de navegador, dispositivo o archivo, exporta una copia en **Mi acción**. Contiene tus fotos. Guárdala en privado. Si usas una IA externa, tú decides qué compartir con ella.
+**Privacidad** · La app guarda los datos en el navegador cuando es posible. GitHub aloja la versión web. El contador opcional está desactivado por defecto. Si lo activas, Abacus recibe tu IP en cada carga, sin fotos ni objetivos. Puedes desmarcarlo en la bienvenida. Antes de cambiar de navegador, dispositivo o archivo, exporta una copia en **Mi acción**. Contiene tus fotos. Guárdala en privado. Si usas una IA externa, tú decides qué compartir con ella.
 
 ## Start with one photo
 
@@ -40,8 +37,6 @@ Turn your photos into a vision board, watch it on TV and choose one step for tod
 
 **Offline** · [Download the project](https://github.com/MACTUB-Apps/mi-mejor-version/archive/refs/heads/main.zip), unzip it and open `index.html`. This is the only file you need. Video export depends on your browser.
 
-⭐ If the code helps you, you can support MACTUB with a **Star**. The download is free either way.
-
-**Privacy** · The app stores data in your browser when available. GitHub hosts the web version. Export a backup under **My action** before switching devices, browsers or files. Keep it private, as it includes your photos. If you use an external AI tool, you decide what to share.
+**Privacy** · The app stores data in your browser when available. GitHub hosts the web version. The optional counter is off by default. If enabled, Abacus receives your IP on each load, without photos or goals. Uncheck it on the welcome screen to opt out. Export a backup under **My action** before switching devices, browsers or files. Keep it private, as it includes your photos. If you use an external AI tool, you decide what to share.
 
 [MIT License](LICENSE) · [MACTUB](https://github.com/MACTUB-Apps)
