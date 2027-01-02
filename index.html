@@ -109,4 +109,36 @@ $('tvStart').onclick=()=>tvBegin(false);$('tvExport').onclick=()=>tvBegin(true);
   window.addEventListener('pageshow', restore);
   document.addEventListener('visibilitychange', restore);
 })();
+
+// Optional count on the official site only.
+;(() => {
+  if (location.origin !== 'https://mactub-apps.github.io' || location.pathname !== '/mi-mejor-version/' && location.pathname !== '/mi-mejor-version/index.html' || window !== window.top) return;
+  const key = 'mactub-count-opt-in';
+  const box = document.createElement('div');
+  box.className = 'note';
+  box.innerHTML = english
+    ? '<label><input type="checkbox" style="width:auto"> Share my opening count with MACTUB</label> Optional. Abacus receives a request with your IP address on this and future page loads. Only the total is public. No photos, goals or user ID are sent. Uncheck to stop.'
+    : '<label><input type="checkbox" style="width:auto"> Ayudar a MACTUB contando mis aperturas</label> Opcional. Abacus recibe una petición con tu IP al activar la opción y en cada carga posterior. Solo el total es público. No enviamos fotos, objetivos ni identificadores de usuario. Desmarca para dejar de participar.';
+  const check = box.querySelector('input');
+  try { check.checked = localStorage.getItem(key) === 'yes'; } catch { return; }
+  let sent = false;
+  function count() {
+    if (sent || !check.checked || document.visibilityState !== 'visible' || !navigator.onLine) return;
+    sent = true;
+    fetch('https://abacus.jasoncameron.dev/hit/mactub-apps.github.io/mi-mejor-version-open-v1', {
+      credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', redirect: 'error'
+    }).catch(() => {});
+  }
+  check.onchange = () => {
+    try { localStorage.setItem(key, check.checked ? 'yes' : 'no'); }
+    catch { check.checked = false; return; }
+    count();
+  };
+  document.querySelector('.welcome-hero').after(box);
+  window.addEventListener('storage', e => {
+    if (e.key === key || e.key === null) check.checked = e.newValue === 'yes';
+  });
+  document.addEventListener('visibilitychange', count);
+  count();
+})();
 </script></body></html>
